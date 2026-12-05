@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e5a4d"/><stop offset="1" stop-color="#00463c"/></linearGradient>
+    <g id="sack"><path d="M0 0 h56 l-4 50 h-48z" fill="#e8dcc0"/><path d="M0 0 h56 l-2 10 h-52z" fill="#cbb98f"/><rect x="16" y="22" width="24" height="12" rx="2" fill="#5d9b3a"/></g>
+    <g id="box"><rect width="60" height="44" fill="#c99a5b"/><rect width="60" height="8" fill="#a97b40"/><rect x="22" y="16" width="16" height="16" fill="#f3e4c6"/></g>
+  </defs>
+  <rect width="800" height="300" fill="url(#w)"/>
+  <g stroke="#e6f5c8" stroke-opacity=".18" stroke-width="2"><path d="M0 70 H800M0 160 H800M0 250 H800"/><path d="M120 0 V300M400 0 V300M680 0 V300"/></g>
+  <g transform="translate(150 110)"><use href="#sack"/><use href="#sack" x="62"/><use href="#sack" x="124"/><use href="#sack" x="31" y="-50"/><use href="#sack" x="93" y="-50"/></g>
+  <g transform="translate(150 200)"><use href="#sack"/><use href="#sack" x="62"/><use href="#sack" x="124"/><use href="#sack" x="186"/></g>
+  <g transform="translate(450 156)"><use href="#box"/><use href="#box" x="66"/><use href="#box" x="132"/><use href="#box" x="33" y="-46"/><use href="#box" x="99" y="-46"/><use href="#box" x="66" y="-92"/></g>
+  <g transform="translate(450 246)"><use href="#box"/><use href="#box" x="66"/><use href="#box" x="132"/><use href="#box" x="198"/></g>
+</svg>

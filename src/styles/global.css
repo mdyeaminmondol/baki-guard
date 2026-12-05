@@ -1,0 +1,84 @@
+/*
+  VOICE   calm, trustworthy field tool for distributors; numbers first
+  IDEA    a paddy-green ledger book: deep green cover, lime highlights, traffic-light trust
+  PICTURE paddy field photo on the owner screen, warehouse stock on batches
+  COLOUR  deep green #00463c, lime #e6f5c8, coral for trouble, amber for caution
+  TYPE    Inter Tight titles, Inter + Hind Siliguri body (Bangla)
+*/
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f7f3, #0b1512);
+  --surface: light-dark(#ffffff, #12201b);
+  --surface-2: light-dark(#eef3ec, #182a24);
+  --ink: light-dark(#10231d, #e6efe9);
+  --muted: light-dark(#53655d, #9db2a8);
+  --line: light-dark(#dbe4dd, #25372f);
+  --brand: #00463c;
+  --brand-2: #0b5f50;
+  --lime: #e6f5c8;
+  --green: light-dark(#17803f, #4ccb7d);
+  --green-bg: light-dark(#e3f4e8, #12321f);
+  --amber: light-dark(#9a6700, #f2c14e);
+  --amber-bg: light-dark(#fdf2d3, #352a0e);
+  --red: light-dark(#c2311d, #ff8a76);
+  --red-bg: light-dark(#fde5e0, #3a1712);
+  --coral: #ff6f59;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(16 35 29 / .06), 0 8px 24px -12px rgb(16 35 29 / .18);
+  --font: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+  --font-head: 'Inter Tight', 'Hind Siliguri', system-ui, sans-serif;
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 72px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.08; }
+h2 { font-size: 19px; }
+h3 { font-size: 17px; }
+p { margin: 0; }
+img { display: block; max-width: 100%; }
+small { font-size: 13px; color: var(--muted); }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; border-radius: 6px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid transparent; font: 600 15px/1 var(--font); cursor: pointer; transition: transform .15s, background-color .2s, box-shadow .2s; }
+.btn:active:not(:disabled) { transform: scale(.97); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--brand-2); box-shadow: 0 6px 16px -6px rgb(0 70 60 / .5); }
+.btn-outline { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn-outline:hover:not(:disabled) { background: var(--surface-2); }
+.btn-lime { background: var(--lime); color: var(--brand); }
+.btn-lime:hover { background: #fff; }
+.btn-ghost-light { background: transparent; color: #fff; border-color: rgb(255 255 255 / .35); }
+.btn-ghost-light:hover { background: rgb(255 255 255 / .1); }
+.btn-lg { min-height: 52px; font-size: 17px; width: 100%; }
+.btn-row { display: flex; gap: 10px; }
+.btn-row .btn { flex: 1; }
+.icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.icon-btn.ok { color: var(--green); }
+.icon-btn.no { color: var(--red); }
+.icon-btn:hover { background: var(--surface-2); }
+.link { background: none; border: 0; color: var(--green); font: 600 14px var(--font); cursor: pointer; min-height: 44px; padding: 0 4px; }
+
+/* Forms */
+.form { display: grid; gap: 14px; }
+.field { display: grid; gap: 6px; }
+.field-label { font-weight: 600; font-size: 14px; }
+.field input, .field select { min-height: 48px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 16px var(--font); }
+.field input:focus, .field select:focus { border-color: var(--brand-2); outline: 3px solid rgb(11 95 80 / .25); outline-offset: 0; }
+.field input:disabled { opacity: .5; }
+.field input[aria-invalid='true'] { border-color: var(--red); }
+.field-hint { font-size: 13px; color: var(--muted); }
+.field-error { color: var(--red); font-size: 14px; min-height: 0; }
+.field-error:empty { display: none; }
+.check { display: flex; align-items: center; gap: 8px; margin-top: 8px; min-height: 44px; cursor: pointer; }
+.check input { width: 20px; height: 20px; accent-color: var(--brand); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
